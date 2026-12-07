@@ -3,5 +3,12 @@
   "version": "1.0.0",
   "description": "Diệt Zombie - by Huy Kun",
   "author": "Huy Kun",
-  "private": true
+  "private": true,
+  "dependencies": {
+    "@capacitor/core": "8.5.0",
+    "@capacitor/ios": "8.5.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.5.0"
+  }
 }
